@@ -1,2 +1,1 @@
-# irisClafier
-tugas Machine learning
+# IrisClafier
